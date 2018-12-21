@@ -12,8 +12,9 @@ printf("codeblock");
 
 > 링크
 
-> [#1](https://github.com/hjiee/Infra/wiki/#1/)
-> [#2](https://github.com/hjiee/Infra/wiki/#2/)
+> [#1](https://github.com/hjiee/Infra/wiki/%23-1)
+
+> [#2](https://github.com/hjiee/Infra/wiki/%23-2)
 
 
 printf("codeblock");
