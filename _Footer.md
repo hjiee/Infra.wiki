@@ -10,7 +10,7 @@ printf("codeblock");
 
 > 링크
 
-> ['test'](http://www.example.com/)
+> ['test'](https://github.com/hjiee/Infra/wiki/AsciiDoc/)
 
 
 printf("codeblock");
