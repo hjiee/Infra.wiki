@@ -11,8 +11,8 @@ Welcome to the test wiki!
     //codeblock
     printf("codeblock");
     printf("codeblock");
+</pre>
 
-<code>
 
 > 링크
 
