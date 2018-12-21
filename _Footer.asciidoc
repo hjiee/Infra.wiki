@@ -8,7 +8,7 @@
 printf("codeblock");
 
 > 링크(pr)
-> ['test'](http://www.example.com/)
+> [test] (http://www.example.com/)
 
 
 printf("codeblock");
