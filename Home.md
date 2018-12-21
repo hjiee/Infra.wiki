@@ -10,7 +10,7 @@ Welcome to the test wiki!
     //codeblock
     printf("codeblock");
     printf("codeblock");
-</pre></code>
+</code></pre>
 
 
 > 링크
