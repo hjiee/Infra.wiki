@@ -7,7 +7,6 @@ Welcome to the test wiki!
 * 목록
 
 <pre>
-
     //codeblock
     printf("codeblock");
     printf("codeblock");
