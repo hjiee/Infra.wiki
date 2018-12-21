@@ -6,11 +6,11 @@ Welcome to the test wiki!
 
 * 목록
 
-<pre>
+<pre><code>
     //codeblock
     printf("codeblock");
     printf("codeblock");
-</pre>
+</pre></code>
 
 
 > 링크
