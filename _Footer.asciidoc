@@ -4,6 +4,9 @@
 
 * 목록
 
+//codeblock
+printf("codeblock");
+
 Edit mode : Creole
 
 Edit mode : AsciiDoc
