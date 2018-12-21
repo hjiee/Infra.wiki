@@ -7,7 +7,8 @@
     printf("codeblock");
 printf("codeblock");
 
-> 링크(pr)
+> 링크
+
 > [test] (http://www.example.com/)
 
 
