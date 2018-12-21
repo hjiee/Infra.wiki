@@ -1,1 +1,0 @@
-Edit mode : Creole
