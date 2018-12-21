@@ -12,7 +12,8 @@ printf("codeblock");
 
 > 링크
 
-> ['test'](https://github.com/hjiee/Infra/wiki/AsciiDoc/)
+> [#1](https://github.com/hjiee/Infra/wiki/#1/)
+> [#2](https://github.com/hjiee/Infra/wiki/#2/)
 
 
 printf("codeblock");
