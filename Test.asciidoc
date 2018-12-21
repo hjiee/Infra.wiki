@@ -5,7 +5,7 @@ Welcome to the test wiki!
 
 * 목록
 
-<pre><code>  
+<pre><code>
     //codeblock
     printf("codeblock");
     printf("codeblock");
