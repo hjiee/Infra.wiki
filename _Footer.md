@@ -1,2 +1,1 @@
-Thank You  
-Love Yourself
+Thank You 
