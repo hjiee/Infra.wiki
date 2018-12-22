@@ -4,4 +4,4 @@
 
 ## Retrofit
 > [#1 [Retrofit] Retrofit이란?](https://github.com/hjiee/Infra/wiki/%23-INDEX)  
-> [#2 [Retrofit] Retrofit 통신 방법](https://github.com/hjiee/Infra/wiki/%23-INDEX)  
+> [#2 [Retrofit]](https://github.com/hjiee/Infra/wiki/%23-INDEX)  
