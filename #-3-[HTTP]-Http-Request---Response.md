@@ -71,8 +71,13 @@ Android Client에서 직접 jsonplaceholder.typicode.com 이라는 Server에 GET
 Response Log에서 프로토콜버전과 리퀘스트처리 결과를 나타내는 상태코드가 정상적으로 확인 되었음을 볼 수 있었습니다.
  
 <p>　</p>
+<p>　</p>
 
+### HTTP 메소드
 
+<div align="center">
+<img src="https://user-images.githubusercontent.com/39892463/50423504-ca62c580-0899-11e9-92ab-59fbdf0ee028.PNG">
+</div>
 
 
 
