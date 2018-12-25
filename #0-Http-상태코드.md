@@ -1,4 +1,10 @@
 
+***
+<div align="center"><img src="https://user-images.githubusercontent.com/39892463/50344785-d4ba5200-056f-11e9-9630-4ee0e01c81b5.png" width="50%"></div>
+<p>　</p>
+<p>　</p>
+<p>　</p>
+
 # 응답 코드
 
 * 100 | Continue (클라이언트로 부터 일부 요청을 받았으며 나머지 정보를 계속 요청함)
