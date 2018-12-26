@@ -69,7 +69,7 @@ Server가 Client로 응답하는 HTTP메시지를 Response메시지 라고 합�
 
 Android Client에서 직접 jsonplaceholder.typicode.com 이라는 Server에 GET 방식의 코드를 작성해보았습니다.  
 Response Log에서 프로토콜버전과 리퀘스트처리 결과를 나타내는 상태코드가 정상적으로 확인 되었음을 볼 수 있었습니다.
- 
+Response{protocol=http/1.1, code=200, message=OK, url=http://jsonplaceholder.typicode.com/posts/1}
 <p>　</p>
 <p>　</p>
 
