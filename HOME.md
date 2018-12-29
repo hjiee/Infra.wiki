@@ -4,7 +4,7 @@
 > [#03 [HTTP] Http Request / Response](https://github.com/hjiee/Infra/wiki/%23-3-%5BHTTP%5D-Http-Request---Response)  
 > [#04 [HTTP] 쿠키와 세션](https://github.com/hjiee/Infra/wiki/%2304-Http-%EC%BF%A0%ED%82%A4%EC%99%80-%EC%84%B8%EC%85%98)  
 > [#05 [HTTP] Http 상태코드](https://github.com/hjiee/Infra/wiki/%230-Http-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C)  
-> [#06 [HTTP] Http 프록시/게이트웨이/터널]  
+> [#06 [HTTP] Http 프록시/게이트웨이/터널](https://github.com/hjiee/Infra/wiki/%2305-%5BHTTP%5D-Http-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4-%ED%84%B0%EB%84%90)  
 > [#0 [HTTP] Http 캐시]  
 > [#0 [HTTP] Http 헤더]  
 > [#0 [HTTP] Http의 약점]  
