@@ -8,6 +8,8 @@
 > [#07 [HTTP] Http 캐시](https://github.com/hjiee/Infra/wiki/%2307-%5BHTTP%5D-Http-%EC%BA%90%EC%8B%9C)  
 > [#08 [HTTP] Http 헤더]  
 > [#0 [HTTP] Http의 약점]  
+> [#0 [HTTP] Https]
+> [#0 [HTTP] Http 인증]
 > [#0 [HTTP] SSL]  
 > [#0 [HTTP] Http 병목현상 ]  
 > [#0 [HTTP] Ddos 공격]  
