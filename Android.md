@@ -4,3 +4,6 @@ https://www.androidhuman.com/lecture/proguard/2016/10/10/common_proguard_rules/
 
 [Android API]  
 https://academy.realm.io/kr/posts/360andev-chris-guzman-android-libraries-beginner/
+
+[우아한형제들 기술블로그]  
+http://woowabros.github.io/
