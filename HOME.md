@@ -12,7 +12,7 @@
 * [#05 [HTTP] Http 상태코드](https://github.com/hjiee/Infra/wiki/%2305-%5BHTTP%5D-Http-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C)  
 * [#06 [HTTP] Http 프록시/게이트웨이/터널](https://github.com/hjiee/Infra/wiki/%2306-%5BHTTP%5D-Http-%ED%94%84%EB%A1%9D%EC%8B%9C-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4-%ED%84%B0%EB%84%90)  
 * [#07 [HTTP] Http 캐시](https://github.com/hjiee/Infra/wiki/%2307-%5BHTTP%5D-Http-%EC%BA%90%EC%8B%9C)  
-* [#08 [HTTP] Http 헤더]  
+* [#08 [HTTP] Http 헤더](https://github.com/hjiee/Infra/wiki/%2308-%5BHTTP%5D-Http-%ED%97%A4%EB%8D%94)  
 * [#0 [HTTP] Http의 약점]  
 * [#0 [HTTP] Https]  
 * [#0 [HTTP] Http 인증]  
