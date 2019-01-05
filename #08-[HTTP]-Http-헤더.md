@@ -122,6 +122,49 @@ HTTP 헤더필드는 위의 구조로 이루어져 있으며 크게 4가지로 �
 > Request   
 <img src="https://user-images.githubusercontent.com/39892463/50640431-346d2000-0fa8-11e9-873b-778860260d0b.PNG">
 
+* Host: 요구된 리소스의 정보
+* User-Agent : Http 클라이언트 정보.
+
+<p>　</p>
+
+
 > Response  
 <img src="https://user-images.githubusercontent.com/39892463/50640434-3636e380-0fa8-11e9-8f86-073b1aa909a7.PNG">
+
+* Status Code
+  - 304(수정되지 않음) : 마지막 요청 이후 요청한 페이지는 수정되지 않았다.
+* Date : 메시지 생성날짜 
+* Cache-Control : 캐싱 동작지정
+  - max-age = 1209600(초)(14일) (max-age : 리스폰스의 최대 경과시간.)
+* Connection : 커넥션관리
+  - keep-alive
+* Server : http서버정보
+  - TS5K
+
+<p>　</p>
+
+***
+
+<img src="https://user-images.githubusercontent.com/39892463/50724468-4deda380-1131-11e9-8c56-e42c8f1f49d8.PNG">
+
+<p>　</p>
+
+> Request
+ * Host : 요구된 리소스의 정보
+ * Accept : 유저 에이전트가 처리 가능한 미디어 타입.
+ * User-Agent : Http 클라이언트 정보.
+   * Mozilla/5.0
+
+
+> Response
+ * Content-Type : 엔티티바디의 미디어 타입
+   * text/html
+ * Cache-Control : 캐싱 동작지정
+   * no-cache : 유효성의 재확인 없이는 캐시사용 금지
+ * Accept-Ranges : 바이트단위의 요구를 수신할 수 있는지 없는지 여부
+   * none
+ * Vary : 프록시 서버에대한 캐시 관리 정보
+   * Accept-Encoding : 콘텐츠 인코딩 우선순위
+ * Transfer-Encoding : 메시지바디의 전송코딩 형식 지정
+   * chunked
 
