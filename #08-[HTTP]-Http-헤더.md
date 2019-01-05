@@ -44,7 +44,7 @@ HTTP 헤더필드는 위의 구조로 이루어져 있으며 크게 4가지로 �
 
 | 헤더 필드 명 | 설명 |
 |:-------:|:-------:|
-| Cache-Control | 캐싱 종작 지정 |
+| Cache-Control | 캐싱 동작 지정 |
 | Connection | Hop-by-hop헤더, 커넥션관리 | 
 | Date | 메시지 생성 날짜 |
 | Pragma | 메시지 제어 |
