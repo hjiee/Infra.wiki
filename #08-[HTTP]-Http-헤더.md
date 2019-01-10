@@ -42,50 +42,50 @@ HTTP 헤더필드는 위의 구조로 이루어져 있으며 크게 4가지로 �
 
 > 일반적 헤더 필드
 
-| 헤더 필드 명 | 설명 |
-|:-------:|:-------:|
-| Cache-Control | 캐싱 동작 지정 |
-| Connection | Hop-by-hop헤더, 커넥션관리 | 
-| Date | 메시지 생성 날짜 |
-| Pragma | 메시지 제어 |
-| Trailer | 메시지의 끝에 있는 헤더의 일람 |
-| Transfer-Encoding | 메시지 바디의 전송 코딩 형식 지정 |
-| Upgrade | 다른 프로토콜에 업그레이드 |
-| Via | 프록시 서버에 관한 정보 |
-| Warning | 에러 통지 |
+| 헤더 필드 명 | 설명 |값 |
+|:-------:|:-------:|:-------:|
+| Cache-Control | 캐싱 동작 지정 | <Request> - no-cache / no-store / max-age / max-state / min-fresh / no-transform / only-if-cached / cache-extension  <Response> - public / private / must-revalidate / proxy-revalidate / s-maxage |
+| Connection | Hop-by-hop헤더, 커넥션관리 | close / Keep-alive |
+| Date | 메시지 생성 날짜 | Fri Jan 11 17:00:00 2019 |
+| Pragma | 메시지 제어 | no-cache |
+| Trailer | 메시지의 끝에 있는 헤더의 일람 | Expires |
+| Transfer-Encoding | 메시지 바디의 전송 코딩 형식 지정 | chunked |
+| Upgrade | 다른 프로토콜에 업그레이드 | TLS/1.0 HTTP/1.1 |
+| Via | 프록시 서버에 관한 정보 | 1.0 gw.hack.jp |
+| Warning | 에러 통지 | Response is state / Disconnection operation |
 
 <p>　</p>
 
 > 리퀘스트 헤더 필드
 
-| 헤더 필드 명 | 설명 |
-|:-------:|:-------:|
-| Accept | 유저 에이전트가 처리 가능한 미디어 타입| 
-| Accept-Charset | 문자셋 우선 순위| 
-| Accept-Encoding | 콘텐츠 인코딩 우선 순위 | 
-| Accept-Language | 언어(자연어) 우선 순위 |
-| Authorization | 웹 인증을 위한 정보 |
-| Except | 서버에 대한 특정 동작의 기대 |
-| From | 유저의 메일 주소 |
-| Host | 요구된 리소스의 호스트 |
-| If-Match | 엔티티 태그의 비교 |
-| If-Modified-Since | 리소스의 갱신 시간 비교 |
-| If-None-Match | 엔티티 태그의 비교(If-Match 와 반대) |
-| If-Range | 리소스의 갱신되지 않은 경우 엔티티의 byte범위의 요구를 송신 |
-| If-Unmodified-Since | 리소스의 갱신 시간 비교(If-Modified-Since 와 반대) |
-| Max-Forwardd | 최대 전송 홉 수 |
-| Proxy-Authorization | 프록시 서버의 클라이언트 인증을 위한 정보 |
-| Range | 엔티티 바이트 범위 요구 |
-| Referer| Request 중의 URI를 취득하는 곳 |
-| TE | 전송 인코딩의 우선순위 |
-| User-Agent | HTTP 클라이언트의 정보 |
+| 헤더 필드 명 | 설명 |값|
+|:-------:|:-------:|:-------:|
+| Accept | 유저 에이전트가 처리 가능한 미디어 타입| text/plain: q=0.3, text/ html
+| Accept-Charset | 문자셋 우선 순위| iso-8859-5,unicode-1-1:q+0.8
+| Accept-Encoding | 콘텐츠 인코딩 우선 순위 | gzip / defalate / compress / identity
+| Accept-Language | 언어(자연어) 우선 순위 |ko-kr / en-us
+| Authorization | 웹 인증을 위한 정보 | basic dWv....
+| Except | 서버에 대한 특정 동작의 기대 |100-continue
+| From | 유저의 메일 주소 |info@naver.com
+| Host | 요구된 리소스의 호스트 |www.naver.com
+| If-Match | 엔티티 태그의 비교 | - 
+| If-Modified-Since | 리소스의 갱신 시간 비교 | Tue. 15 Apr 2019 00:00:00 GMT
+| If-None-Match | 엔티티 태그의 비교(If-Match 와 반대) | - 
+| If-Range | 리소스의 갱신되지 않은 경우 엔티티의 byte범위의 요구를 송신 | - 
+| If-Unmodified-Since | 리소스의 갱신 시간 비교(If-Modified-Since 와 반대) | -
+| Max-Forwardd | 최대 전송 홉 수 |-
+| Proxy-Authorization | 프록시 서버의 클라이언트 인증을 위한 정보 |-
+| Range | 엔티티 바이트 범위 요구 |-
+| Referer| Request 중의 URI를 취득하는 곳 |-
+| TE | 전송 인코딩의 우선순위 | gzip, deflate:q=0.5
+| User-Agent | HTTP 클라이언트의 정보 |Mozilla/5.0 (Windows NT 6.1) ...
 
 <p>　</p>
 
 > 리스폰스 헤더 필드
 
-| 헤더 필드 명 | 설명 |
-|:-------:|:-------:|
+| 헤더 필드 명 | 설명 |값|
+|:-------:|:-------:|:-------:|
  | Accept-Ranges | 바이트 단위의 요구를 수산할 수 있는 지 여부 | 
  | Age | 리소스의 지정 경과 시간 | 
  | Etag | 리소스 특정하기 위한 정보 | 
