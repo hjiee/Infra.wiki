@@ -8,5 +8,6 @@ https://academy.realm.io/kr/posts/360andev-chris-guzman-android-libraries-beginn
 [우아한형제들 기술블로그]  
 http://woowabros.github.io/
 
-[Android Device Metirics]
-https://material.io/tools/devices/
+[Android Device Metirics]  
+https://material.io/tools/devices/  
+https://material.io/
