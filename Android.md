@@ -35,4 +35,5 @@ http://labs.rampinteractive.co.uk/android_dp_px_calculator/
 각 화면 밀도 별로 pixel, dp, sp, mm, inch, pt 로 계산 값을 확인 할 수 있다.  
 https://pixplicity.com/dp-px-converter
 
+https://github.com/redwarp/9-patch-resizer
 
