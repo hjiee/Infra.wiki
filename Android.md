@@ -8,6 +8,12 @@ https://academy.realm.io/kr/posts/360andev-chris-guzman-android-libraries-beginn
 [우아한형제들 기술블로그]  
 http://woowabros.github.io/
 
+[카카오 기술블로그]  
+http://tech.kakao.com/
+
+[카카오 SDK]  
+http://re-build.tistory.com/9
+
 [Android Device Metirics]  
 https://material.io/tools/devices/  
 https://material.io/  
