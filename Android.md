@@ -20,7 +20,8 @@ http://re-build.tistory.com/11
 [Android Device Metirics]  
 https://material.io/tools/devices/  
 https://material.io/  
-https://www.appvillage.or.kr/main/main.do
+https://www.appvillage.or.kr/main/main.do  
+http://troy.labs.daum.net/
 
 [Android]  
 http://sjava.net  
@@ -33,4 +34,5 @@ http://labs.rampinteractive.co.uk/android_dp_px_calculator/
 -2. Pixplicity DP/PX converter  
 각 화면 밀도 별로 pixel, dp, sp, mm, inch, pt 로 계산 값을 확인 할 수 있다.  
 https://pixplicity.com/dp-px-converter
+
 
