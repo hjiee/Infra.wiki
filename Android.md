@@ -24,4 +24,7 @@ https://www.appvillage.or.kr/main/main.do
 
 [Android]  
 http://sjava.net  
-https://www.androidpub.com/index.php?mid=android_dev_info&category=108970
+https://www.androidpub.com/index.php?mid=android_dev_info&category=108970  
+
+* dp px 계산  
+http://labs.rampinteractive.co.uk/android_dp_px_calculator/
