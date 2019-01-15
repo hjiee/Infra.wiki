@@ -27,6 +27,9 @@ http://troy.labs.daum.net/
 http://sjava.net  
 https://www.androidpub.com/index.php?mid=android_dev_info&category=108970  
 
+[SHA-1 Key]  
+http://puzzleleaf.tistory.com/167
+
 -1. Android DP/PX converter  
 각 화면 밀도 별로 dp 를 pixel 로 pixel 을 dp 로 간단하게 확인 해 볼 수 있다.  
 http://labs.rampinteractive.co.uk/android_dp_px_calculator/
