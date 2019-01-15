@@ -26,7 +26,8 @@ http://troy.labs.daum.net/
 
 [Android]  
 http://sjava.net  
-https://www.androidpub.com/index.php?mid=android_dev_info&category=108970  
+https://www.androidpub.com/index.php?mid=android_dev_info&category=108970   
+http://mailmail.tistory.com/18  
 
 [SHA-1 Key]  
 http://puzzleleaf.tistory.com/167  
