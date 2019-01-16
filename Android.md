@@ -29,6 +29,9 @@ http://sjava.net
 https://www.androidpub.com/index.php?mid=android_dev_info&category=108970   
 http://mailmail.tistory.com/18  
 
+[Android Documents]  
+https://developer.android.com/about/versions/pie/  
+
 [SHA-1 Key]  
 http://puzzleleaf.tistory.com/167  
 http://blog.naver.com/PostView.nhn?blogId=jungeun85623&logNo=220607717078&categoryNo=0&parentCategoryNo=11&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView
