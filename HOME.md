@@ -14,7 +14,7 @@
 * [#07 [HTTP] Http 캐시](https://github.com/hjiee/Infra/wiki/%2307-%5BHTTP%5D-Http-%EC%BA%90%EC%8B%9C)  
 * [#08 [HTTP] Http 헤더](https://github.com/hjiee/Infra/wiki/%2308-%5BHTTP%5D-Http-%ED%97%A4%EB%8D%94)  
   * [#08-1 [HTTP] HTTP 헤더 값](https://github.com/hjiee/Infra/wiki/%2308-1-%5BHTTP%5D-HTTP-%ED%97%A4%EB%8D%94-%EA%B0%92)
-* [#0 [HTTP] Http의 약점]  
+* [#09 [HTTP] Http의 약점](https://github.com/hjiee/Infra/wiki/%5B%2309-%5BHTTP%5D-Http%EC%9D%98-%EC%95%BD%EC%A0%90%5D)  
 * [#0 [HTTP] Https]  
 * [#0 [HTTP] Http 인증]  
 * [#0 [HTTP] SSL]   
